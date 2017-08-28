@@ -4,8 +4,11 @@ Investigate other boilerplates and ideas from other hapi-pros.
 ## Other boilerplates
 * https://github.com/franzip/generator-hapi-api-stack
 
-## Other tech stacks
+## Caching / ORM integration
 * https://github.com/devinivy/dogwater
 * https://github.com/hapijs/catbox-memory
 * http://waterlinejs.org/
 * http://sailsjs.com/
+
+## NTH / Clean-up / Presentation
+* https://github.com/danielb2/blipp
