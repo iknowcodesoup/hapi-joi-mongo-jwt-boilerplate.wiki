@@ -11,6 +11,7 @@ Investigate other boilerplates and ideas from other hapi-pros.
 * https://github.com/hapijs/catbox-memory
 * http://waterlinejs.org/
 * http://sailsjs.com/
+* https://www.npmjs.com/package/query-to-mongo 
 
 ## NTH / Clean-up / Presentation
 * https://github.com/danielb2/blipp
