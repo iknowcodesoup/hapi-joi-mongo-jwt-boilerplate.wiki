@@ -6,6 +6,7 @@ Investigate other boilerplates and ideas from other hapi-pros.
 * https://github.com/bartonhammond/snowflake-hapi-openshift
 
 ## Caching / ORM integration
+* https://github.com/dwyl/hapi-auth-jwt2-example
 * https://github.com/devinivy/dogwater
 * https://github.com/hapijs/catbox-memory
 * http://waterlinejs.org/
