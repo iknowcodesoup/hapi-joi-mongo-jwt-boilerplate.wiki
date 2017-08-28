@@ -3,6 +3,7 @@ Investigate other boilerplates and ideas from other hapi-pros.
 
 ## Other boilerplates
 * https://github.com/franzip/generator-hapi-api-stack
+* https://github.com/bartonhammond/snowflake-hapi-openshift
 
 ## Caching / ORM integration
 * https://github.com/devinivy/dogwater
