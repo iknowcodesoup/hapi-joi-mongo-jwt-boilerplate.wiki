@@ -5,6 +5,12 @@ Investigate other boilerplates and ideas from other hapi-pros.
 * https://github.com/franzip/generator-hapi-api-stack
 * https://github.com/bartonhammond/snowflake-hapi-openshift
 
+## Authentication
+* https://approov.io/blog/mobile-api-security-techniques-part-3.html
+* https://en.wikipedia.org/wiki/Salted_Challenge_Response_Authentication_Mechanism
+* https://en.wikipedia.org/wiki/Secure_Remote_Password_protocol
+* https://en.wikipedia.org/wiki/Challenge%E2%80%93response_authentication
+
 ## Caching / ORM integration
 * https://github.com/dwyl/hapi-auth-jwt2-example
 * https://github.com/devinivy/dogwater
